@@ -28,5 +28,5 @@ Citation format available [here](https://scholar.google.com/scholar?cluster=1205
 
 Authored by **[Rishabh Misra](https://rishabhmisra.github.io/?utm_source=github&utm_medium=clothing_fit_readme)** (Principal ML Architect at Atlassian · ex-Twitter, Attentive, Amazon · Co-author of [*Sculpting Data for ML*](https://amzn.to/3x83HNG) · [LinkedIn](https://www.linkedin.com/in/rishabhmisra33/) · [X](https://x.com/rishabh_misra_)).
 
-* **AI Systems at Scale (Free Biweekly Newsletter + 3-Page Reference Pack PDF):** Subscribe at [aisystemsatscale.substack.com](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=clothing_fit_readme) for first-principles essays on AI modeling, foundation models, generative recommenders (Semantic IDs, cold-start), evaluation rigor, and production LLM inference.
+* **AI Systems at Scale (Free Newsletter + 3-Page Reference Pack PDF):** Subscribe at [aisystemsatscale.substack.com](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=clothing_fit_readme) for first-principles essays on AI modeling, foundation models, generative recommenders (Semantic IDs, cold-start), evaluation rigor, and production LLM inference.
 * **Enterprise Advisory, Team Intensives & AI GTM:** [rishabhmisra.github.io/collaborate/](https://rishabhmisra.github.io/collaborate/?ref=github-clothing-fit)
